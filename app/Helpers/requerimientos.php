@@ -112,7 +112,7 @@ function getCopyDetallesFinalizacionEntrevista($data, $tipoContrato){
 
     $t5 = 'https://holabertha.com/cuenta-bancaria *(Dar clic)*' . "\r\n" . "\r\n";
 
-    $t6 = 'También puede usar YAPE a este número corporativo a nombre de *Empleos Residencial La Molina*: 999256807';
+    $t6 = 'También puede usar YAPE o PLIN a este número a nombre del Sr. Jorge Wankun (*Representante Legal*): 999256802';
 
     if ($tipoContrato == 1){
         $result = $t1 . $t2 . (($data->tipocomision == 3) ? '' : $t3 . $t4 . $t5 . $t6);
